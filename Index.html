@@ -1,0 +1,15 @@
+<form id="profile">
+    <input id="name">
+    <button>Submit</button>
+</form>
+
+<script>
+    const showError = console.log;
+
+    const form = document.querySelector("#profile");
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.querySelector("#name").value.trim();
+        if (name === "") showError("Required");
+    });
+</script>
